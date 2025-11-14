@@ -592,7 +592,7 @@ routeAlias: workflow-serial-processing-2
 <div class="grid grid-cols-[3fr_2fr] gap-4 text-xs">
   <div>
 
-  ### 感易落地案例
+  ### 某企业落地案例
 
   - <span text-blue-300 text-base>简单知识库问答</span>：
     > 收到Query→知识库检索→答案总结（LLM）→答案输出
@@ -652,7 +652,7 @@ routeAlias: workflow-routing
 <div class="grid grid-cols-[4fr_3fr] gap-4 text-xs">
 <div >
 
-### 感易落地案例
+### 某企业落地案例
 
 - <span text-blue-300 text-base>客服查询分类</span>：
   >   收到查询→问题路由→检索FAQ→FAQ选择(LLM)→答案输出
@@ -709,7 +709,7 @@ routeAlias: workflow-parallel-processing
 
 <div >
 
-### 感易落地案例
+### 某企业落地案例
 
 - <span text-blue-300 text-base>长文本摘要</span>：
   > 分段文本清洗+摘要（并行）→汇总成果
@@ -780,7 +780,7 @@ routeAlias: agent-orchestrator-executor
 
 <div>
 
-### 感易落地实践
+### 某企业落地实践
 
 - <span text-blue-300 text-base>知识问答升级：CubeResearch</span>
   > 编排者：负责任务分解、搜索策略制定和结果整合
@@ -865,9 +865,9 @@ transition: slide-up
 routeAlias: platform-architecture
 ---
 
-# 2.2 感易智能体平台架构实现
+# 2.2 某企业智能体平台架构实现
 
-<img src="/images/architecture.png" alt="感易智能体平台架构" class="w-75% rounded-lg mx-auto">
+<img src="/images/architecture.png" alt="某企业智能体平台架构" class="w-75% rounded-lg mx-auto">
 
 
 ---
